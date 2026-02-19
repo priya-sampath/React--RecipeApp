@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { BrowserRouter as Router, Routes, Route } from 'react-router';
 import { Navbar } from './Navbar';
 import  Hero  from './Hero';
-import Content from './content';
+import Content from './Content';
 import { Favourites } from './Favourites';
 import ShowdetailsCard from './ShowdetailsCard';
 
