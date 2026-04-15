@@ -1,7 +1,7 @@
 # 🍽️ Recipe Search App
 
 A React-based recipe discovery app powered by [TheMealDB API](https://www.themealdb.com/). Search for recipes, browse by area, category or ingredient, save your favourites, and view full recipe details.
-
+Link - https://recipeapp-r.netlify.app/
 ---
 
 ## 🚀 Features
